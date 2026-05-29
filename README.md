@@ -1,7 +1,3 @@
-# 💫 About Me:
-👋 Hi, I’m Ahmed – an IT professional, data science enthusiast, and Neo4j Certified Professional with over 6 years of expertise in IT operations, project management, and infrastructure design.<br><br>💻 I specialize in:<br><br>Cloud & Hyper-converged Infrastructure: Expertise in Nutanix EUC and MCI.<br>Data Science & Analytics: Passionate about ML-based decision-making, BI reports, and renewable energy research (perovskite solar cells).<br>Web Development: Proficient in Three.js, Vite, and creating minimalist 3D designs.<br>🎯 I'm currently diving into quantitative finance, project management, and consulting, while pursuing a master's in data science.<br><br>✨ Fun Fact: I enjoy blending creativity with tech, whether it's designing chrome hearts-inspired jewelry or optimizing systems for cutting-edge innovation.<br><br>📫 Let’s collaborate!
-
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmedbatrun) 
 
